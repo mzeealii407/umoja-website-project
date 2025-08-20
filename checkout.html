@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - UmojaStores</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body data-page="checkout">
+ <header>
+    <div class="logo">UmojaStores</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+    <div id="userChip"></div>
+  </header>
+  <h2>Order Summary</h2>
+  <table>
+    <tbody id="summaryBody"></tbody>
+  </table>
+  <h3>Total: <span id="summaryTotal"></span></h3>
+
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="text" placeholder="Address" required>
+    <input type="tel" placeholder="Phone" required>
+    <select required>
+      <option value="">Payment Method</option>
+      <option value="mpesa">M-Pesa</option>
+      <option value="card">Card</option>
+    </select>
+    <button type="submit" class="button">Place Order</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

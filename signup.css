@@ -1,0 +1,18 @@
+.form {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#signupMsg {
+  margin-bottom: 10px;
+  font-size: 0.9em;
+}
+#signupMsg.error {
+  color: red;
+}

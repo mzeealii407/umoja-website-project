@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - UmojaStores</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body data-page="signup">
+  
+  <header>
+    <div class="logo">UmojaStores</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+    <div id="userChip"></div>
+  </header>
+
+  <form id="signupForm" class="form">
+    <h2>Sign Up</h2>
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <input type="password" name="confirm" placeholder="Confirm Password" required>
+    <div id="signupMsg"></div>
+    <button type="submit" class="button">Sign Up</button>
+    <p>already have an account?... <a href="login.html">Login</a></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
